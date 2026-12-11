@@ -1,0 +1,4 @@
+streamlit>=1.68
+rapidfuzz>=3.0
+pillow>=10.0
+requests>=2.31

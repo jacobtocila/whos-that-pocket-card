@@ -1,0 +1,22 @@
+# Downloaded API responses and images
+.cache/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local game data (per machine, not for the repo)
+best_scores.json
+leaderboard.json
+
+# Local tool config
+.claude/
+.streamlit/secrets.toml
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
